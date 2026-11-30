@@ -1,0 +1,481 @@
+{
+  "issues": [
+    {
+      "issueid": 1,
+      "issuecontext": null,
+      "emotion": "tense",
+      "description": "This content now arrives via http.",
+      "timelimit": 120,
+      "actions": [
+        {
+          "actionid": 1,
+          "action": "Go ahead and open doors",
+          "consequence": "Okay, I'll get on that now",
+          "rating": 3,
+          "newemotion": "happy",
+          "nextissueid": 2
+        },
+        {
+          "actionid": 2,
+          "action": "No, wait until I've got the ok from everyone",
+          "consequence": "Cool, let me know when you're ready",
+          "rating": 3,
+          "newemotion": "bored",
+          "nextissueid": 2
+        },
+        {
+          "actionid": 0,
+          "action": "Do nothing",
+          "consequence": null,
+          "rating": 2,
+          "newemotion": null,
+          "nextissueid": 2
+        }
+      ]
+    },
+    {
+      "issueid": 2,
+      "issuecontext": null,
+      "emotion": null,
+      "description": "Increased number of people entering the venue",
+      "timelimit": 120,
+      "actions": [
+        {
+          "actionid": 1,
+          "action": "Get more information",
+          "consequence": null,
+          "rating": 3,
+          "newemotion": null,
+          "nextissueid": 3
+        },
+        {
+          "actionid": 2,
+          "action": "Stop ingress",
+          "consequence": null,
+          "rating": 2,
+          "newemotion": null,
+          "nextissueid": 3
+        },
+        {
+          "actionid": 0,
+          "action": "Do nothing",
+          "consequence": null,
+          "rating": 2,
+          "newemotion": null,
+          "nextissueid": 4
+        }
+      ]
+    },
+    {
+      "issueid": 3,
+      "issuecontext": null,
+      "emotion": null,
+      "description": "60% in already and sold out for this evening; foyer is very full; queues building outside",
+      "timelimit": 120,
+      "actions": [
+        {
+          "actionid": 1,
+          "action": "Give clearance to open the doors to the arena",
+          "consequence": null,
+          "rating": 3,
+          "newemotion": null,
+          "nextissueid": 6
+        },
+        {
+          "actionid": 2,
+          "action": "Ask FOH staff to direct attendees to other FOH spaces/bars",
+          "consequence": null,
+          "rating": 2,
+          "newemotion": null,
+          "nextissueid": 4
+        },
+        {
+          "actionid": 3,
+          "action": "Call show-stop",
+          "consequence": null,
+          "rating": 1,
+          "newemotion": null,
+          "nextissueid": 13
+        },
+        {
+          "actionid": 0,
+          "action": "Do nothing",
+          "consequence": null,
+          "rating": 1,
+          "newemotion": null,
+          "nextissueid": 5
+        }
+      ]
+    },
+    {
+      "issueid": 4,
+      "issuecontext": null,
+      "emotion": null,
+      "description": "The foyer is heavily congested and no more people can get in.",
+      "timelimit": 120,
+      "actions": [
+        {
+          "actionid": 1,
+          "action": "Open doors to arena (before congestion becomes unbearable)",
+          "consequence": null,
+          "rating": 3,
+          "newemotion": null,
+          "nextissueid": 6
+        },
+        {
+          "actionid": 0,
+          "action": "Do nothing",
+          "consequence": null,
+          "rating": 1,
+          "newemotion": null,
+          "nextissueid": 5
+        }
+      ]
+    },
+    {
+      "issueid": 5,
+      "issuecontext": null,
+      "emotion": null,
+      "description": "The foyer is really bad, the head of security is saying we have to open the arena doors",
+      "timelimit": 60,
+      "actions": [
+        {
+          "actionid": 1,
+          "action": "Open the doors to the arena",
+          "consequence": null,
+          "rating": 2,
+          "newemotion": null,
+          "nextissueid": 6
+        },
+        {
+          "actionid": 2,
+          "action": "Call show stop and clear venue",
+          "consequence": null,
+          "rating": 1,
+          "newemotion": null,
+          "nextissueid": 13
+        },
+        {
+          "actionid": 0,
+          "action": "Do nothing",
+          "consequence": null,
+          "rating": 1,
+          "newemotion": null,
+          "nextissueid": 13
+        }
+      ]
+    },
+    {
+      "issueid": 6,
+      "issuecontext": null,
+      "emotion": null,
+      "description": "We have 90% capacity in the venue (from the steward count on the door) but only 80% of tickets have been scanned.",
+      "timelimit": 120,
+      "actions": [
+        {
+          "actionid": 1,
+          "action": "Get more information",
+          "consequence": null,
+          "rating": 2,
+          "newemotion": null,
+          "nextissueid": 7
+        },
+        {
+          "actionid": 2,
+          "action": "Stop ingresss to the arena and FOH to give time to sort it out",
+          "consequence": null,
+          "rating": 3,
+          "newemotion": null,
+          "nextissueid": 8
+        },
+        {
+          "actionid": 3,
+          "action": "Deploy security to manage ingress and queues",
+          "consequence": null,
+          "rating": 3,
+          "newemotion": null,
+          "nextissueid": 8
+        },
+        {
+          "actionid": 4,
+          "action": "Cancel event/call show-stop",
+          "consequence": null,
+          "rating": 1,
+          "newemotion": null,
+          "nextissueid": 13
+        },
+        {
+          "actionid": 0,
+          "action": "Do nothing",
+          "consequence": null,
+          "rating": 1,
+          "newemotion": null,
+          "nextissueid": 13
+        }
+      ]
+    },
+    {
+      "issueid": 7,
+      "issuecontext": null,
+      "emotion": null,
+      "description": "Number in without tickets is estimated at 250 but we can't identify who",
+      "timelimit": 180,
+      "actions": [
+        {
+          "actionid": 1,
+          "action": "Undertake a ticket check of all attendees to identify the fake tickets ",
+          "consequence": "This will take us 15mins at least!",
+          "rating": 2,
+          "newemotion": null,
+          "nextissueid": 9
+        },
+        {
+          "actionid": 2,
+          "action": "Focus on managing crowds with FOH team and security",
+          "consequence": null,
+          "rating": 3,
+          "newemotion": null,
+          "nextissueid": 8
+        },
+        {
+          "actionid": 0,
+          "action": "Do nothing",
+          "consequence": null,
+          "rating": 1,
+          "newemotion": null,
+          "nextissueid": 13
+        }
+      ]
+    },
+    {
+      "issueid": 8,
+      "issuecontext": null,
+      "emotion": null,
+      "description": "15 mins until the show is due to start; 2800 have been admitted to the arena; approx. 500 in the queue outside",
+      "timelimit": 180,
+      "actions": [
+        {
+          "actionid": 1,
+          "action": "Admit another 200 but no more",
+          "consequence": "We started the show on time.",
+          "rating": 3,
+          "newemotion": null,
+          "nextissueid": 10
+        },
+        {
+          "actionid": 2,
+          "action": "Stop all ingress",
+          "consequence": null,
+          "rating": 2,
+          "newemotion": null,
+          "nextissueid": 10
+        },
+        {
+          "actionid": 3,
+          "action": "Let everyone into the arena",
+          "consequence": null,
+          "rating": 1,
+          "newemotion": null,
+          "nextissueid": 11
+        },
+        {
+          "actionid": 4,
+          "action": "Call show stop",
+          "consequence": null,
+          "rating": 1,
+          "newemotion": null,
+          "nextissueid": 13
+        },
+        {
+          "actionid": 0,
+          "action": "Do nothing",
+          "consequence": null,
+          "rating": 1,
+          "newemotion": null,
+          "nextissueid": 13
+        }
+      ]
+    },
+    {
+      "issueid": 9,
+      "issuecontext": null,
+      "emotion": null,
+      "description": "10 mins until the show is due to start; 2800 have been admitted to the arena; approx. 500 in the queue outside; Those with fake tickets have been identified",
+      "timelimit": 120,
+      "actions": [
+        {
+          "actionid": 1,
+          "action": "Evict all those with fake tickets\nAdmit genuine ticket holders only",
+          "consequence": "It's going to take us a little while. Approx 10mins",
+          "rating": 2,
+          "newemotion": null,
+          "nextissueid": 14
+        },
+        {
+          "actionid": 2,
+          "action": "Let everyone into the arena",
+          "consequence": null,
+          "rating": 1,
+          "newemotion": null,
+          "nextissueid": 10
+        },
+        {
+          "actionid": 3,
+          "action": "Admit another 200 but no more",
+          "consequence": "We started the show a few minutes late",
+          "rating": 3,
+          "newemotion": null,
+          "nextissueid": 10
+        },
+        {
+          "actionid": 0,
+          "action": "Do nothing",
+          "consequence": null,
+          "rating": 1,
+          "newemotion": null,
+          "nextissueid": 13
+        }
+      ]
+    },
+    {
+      "issueid": 10,
+      "issuecontext": null,
+      "emotion": null,
+      "description": "There are high levels of tension in the arena; angry and disappointed fans outside are trying to break in via emergency exits.",
+      "timelimit": 180,
+      "actions": [
+        {
+          "actionid": 1,
+          "action": "Deploy security to guard entry points/edge of stage/emergency exits; call police to manage antisocial behaviour outside",
+          "consequence": null,
+          "rating": 3,
+          "newemotion": null,
+          "nextissueid": 14
+        },
+        {
+          "actionid": 2,
+          "action": "Deploy security to exterior of emergency exits",
+          "consequence": null,
+          "rating": 2,
+          "newemotion": null,
+          "nextissueid": 12
+        },
+        {
+          "actionid": 0,
+          "action": "Do nothing",
+          "consequence": null,
+          "rating": 1,
+          "newemotion": null,
+          "nextissueid": 13
+        }
+      ]
+    },
+    {
+      "issueid": 11,
+      "issuecontext": null,
+      "emotion": null,
+      "description": "Reports of overcrowding by the stage; reports of emergency exits being breached.",
+      "timelimit": 120,
+      "actions": [
+        {
+          "actionid": 1,
+          "action": "Call show stop; security to disperse crowd via emergency exits",
+          "consequence": null,
+          "rating": 2,
+          "newemotion": null,
+          "nextissueid": 13
+        },
+        {
+          "actionid": 0,
+          "action": "Do nothing",
+          "consequence": null,
+          "rating": 1,
+          "newemotion": null,
+          "nextissueid": 13
+        }
+      ]
+    },
+    {
+      "issueid": 12,
+      "issuecontext": null,
+      "emotion": null,
+      "description": "Ongoing issues at FOH and emergency exits; band play partial set",
+      "timelimit": null,
+      "actions": [
+        {
+          "actionid": 1,
+          "action": "Maintain communication across the team; close the event early",
+          "consequence": null,
+          "rating": 2,
+          "newemotion": null,
+          "nextissueid": 16
+        },
+        {
+          "actionid": 0,
+          "action": "Do nothing",
+          "consequence": "Issues are escalating, the Police are being called",
+          "rating": 1,
+          "newemotion": null,
+          "nextissueid": 13
+        }
+      ]
+    },
+    {
+      "issueid": 13,
+      "issuecontext": null,
+      "emotion": null,
+      "description": "Struggling to manage egress safely; people are getting injured in the crush; very angry and frustrated behaviours from attendees, band/performers, staff team; staff team are exhausted and unable to work together or communicate effectively",
+      "timelimit": 240,
+      "actions": [
+        {
+          "actionid": 1,
+          "action": "Reassure the team, direct where appropriate, call emergency services",
+          "consequence": null,
+          "rating": 2,
+          "newemotion": null,
+          "nextissueid": 16
+        },
+        {
+          "actionid": 0,
+          "action": "Do nothing",
+          "consequence": null,
+          "rating": 1,
+          "newemotion": null,
+          "nextissueid": 17
+        }
+      ]
+    },
+    {
+      "issueid": 14,
+      "issuecontext": null,
+      "emotion": null,
+      "description": "Venue secured; show starts 15 mins late; exterior issues resolved with Police support; band play full set",
+      "timelimit": null,
+      "actions": null
+    },
+    {
+      "issueid": 15,
+      "issuecontext": null,
+      "emotion": null,
+      "description": "Venue secured; exterior issues resolved with Police support; band play full set",
+      "timelimit": null,
+      "actions": null
+    },
+    {
+      "issueid": 16,
+      "issuecontext": null,
+      "emotion": null,
+      "description": "Controlled evacuation; liaison with Police support; minimal injuries",
+      "timelimit": null,
+      "actions": null
+    },
+    {
+      "issueid": 17,
+      "issuecontext": null,
+      "emotion": null,
+      "description": "Fatalities; major incident declared; handed to emergency services",
+      "timelimit": null,
+      "actions": null
+    }
+  ]
+}
